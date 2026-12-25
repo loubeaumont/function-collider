@@ -8,7 +8,7 @@ A math game where graphs fight. Drag, release, and hit the enemy with your graph
 
 - Free, nothing to install, no account. Works on phones and computers.
 - 16 characters and 22 levels, from slopes to partial derivatives.
-- Play the levels, the computer, or a friend on the same device.
+- Play the levels, the computer, or a friend.
 - English, 简体中文, 繁體中文.
 
 This repository holds the finished website only. The source code is not public.
