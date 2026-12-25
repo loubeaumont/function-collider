@@ -2,7 +2,7 @@
 <html lang="en" class="site">
 <head>
 <meta charset="utf-8">
-<script>try{var l=localStorage.fclang||navigator.language||"";/^zh/i.test(l)&&location.replace((/tw|hk|mo|hant/i.test(l)?"tw/":"zh/")+location.search)}catch{}</script>
+<script>try{var l=localStorage.fclang||"";/^zh/.test(l)&&location.replace((l==="zh-TW"?"tw/":"zh/")+location.search)}catch{}</script>
 <title>Function Collider: a math game where graphs fight</title>
 <meta name="description" content="Drag, release, and hit the enemy with your graph. Steeper hurts more. From slopes to partial derivatives, alone or with friends. Free in your browser.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
